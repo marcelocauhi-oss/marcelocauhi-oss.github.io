@@ -1,3 +1,76 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><title>MORAH</title></head>
-<body>ok</body></html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MORAH Imobiliária Uberaba</title>
+<meta name="description" content="MORAH Imobiliária Uberaba — casas, apartamentos, terrenos e salas comerciais para comprar em Uberaba/MG.">
+<link rel="stylesheet" href="https://alylndyvgarjitsotacq.supabase.co/storage/v1/object/public/site/style.css">
+
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand" onclick="go('home')">
+      <div class="mark">M</div>
+      <div>
+        <strong>MORAH</strong>
+        <small>Imobiliária Uberaba</small>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <button data-v="home" class="on" onclick="go('home')">Início</button>
+      <button data-v="imoveis" onclick="go('imoveis')">Imóveis</button>
+      <button data-v="sobre" onclick="go('sobre')">A imobiliária</button>
+      <button data-v="contato" onclick="go('contato')">Contato</button>
+    </nav>
+    <div class="top-cta">
+      <button class="btn btn-line btn-sm" onclick="go('painel')">Painel</button>
+      <button class="btn btn-gold btn-sm" onclick="go('contato')">Fale com a MORAH</button>
+    </div>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><div class="mark">M</div><div><strong>MORAH</strong><small>Imobiliária Uberaba</small></div></div>
+        <p>Compra e venda de imóveis em Uberaba e região. Assessoria completa, do primeiro contato à entrega das chaves.</p>
+        <p style="color:#6f8399">CRECI-MG MGJ 7746</p>
+      </div>
+      <div>
+        <h4>Navegar</h4>
+        <a onclick="go('home')">Início</a>
+        <a onclick="go('imoveis')">Imóveis à venda</a>
+        <a onclick="go('sobre')">A imobiliária</a>
+      </div>
+      <div>
+        <h4>Atendimento</h4>
+        <a onclick="go('contato')">Fale com um corretor</a>
+        <a onclick="go('contato')">Anuncie seu imóvel</a>
+        <a onclick="go('contato')">Simular financiamento</a>
+        <a onclick="go('painel')">Área do corretor</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p id="fone-foot">(34) 3336-4849 · (34) 99998-9406</p>
+        <a id="mail-foot" href="mailto:morahimobiliaria@gmail.com" style="color:inherit">morahimobiliaria@gmail.com</a>
+        <p>Rua Manuel Capuci, 132<br>Residencial Maria Oliveira — Uberaba/MG</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="ano"></span> MORAH Imobiliária Uberaba. Todos os direitos reservados.</span>
+      <span>Imóveis e valores de demonstração.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="https://alylndyvgarjitsotacq.supabase.co/storage/v1/object/public/site/app1.js"></script>
+<script src="https://alylndyvgarjitsotacq.supabase.co/storage/v1/object/public/site/app2.js"></script>
+</body>
+</html>
