@@ -1,19 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url>
-<loc>https://morahimobiliariauberaba.com.br/</loc>
-<lastmod>2026-12-06</lastmod>
-<changefreq>daily</changefreq>
-<priority>1.0</priority>
-<image:image><image:loc>https://alylndyvgarjitsotacq.supabase.co/functions/v1/img?f=stock-casa-fachada.jpg</image:loc><image:title>Casa alto padrão com piscina e área gourmet no Santa Marta, Uberaba</image:title></image:image>
-<image:image><image:loc>https://alylndyvgarjitsotacq.supabase.co/functions/v1/img?f=stock-predio.jpg</image:loc><image:title>Apartamento 3 quartos com varanda gourmet no Jardim Induberaba, Uberaba</image:title></image:image>
-<image:image><image:loc>https://alylndyvgarjitsotacq.supabase.co/functions/v1/img?f=stock-terreno.jpg</image:loc><image:title>Lotes e terrenos à venda em Uberaba/MG</image:title></image:image>
-</url>
-<url>
-<loc>https://morahimobiliariauberaba.com.br/loteamentos/residencial-maria-oliveira.html</loc>
-<lastmod>2026-12-06</lastmod>
-<priority>0.9</priority>
-<image:image><image:loc>https://alylndyvgarjitsotacq.supabase.co/functions/v1/img?f=stock-terreno.jpg</image:loc><image:title>Loteamento Residencial Maria Oliveira em Uberaba/MG, lotes de 250 m²</image:title></image:image>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://morahimobiliariauberaba.com.br/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1012-cobertura-duplex-com-terraco-privativo.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1008-sobrado-4-quartos-em-condominio-fechado.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1013-chacara-com-pomar-e-nascente.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1022-casa-4-quartos-em-condominio-com-seguranca-24h.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1002-apartamento-3-quartos-com-varanda-gourmet.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1010-terreno-com-1-200-m2-frente-para-avenida.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1019-casa-3-quartos-com-quintal-e-garagem-coberta.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1003-casa-terrea-reformada-em-bairro-tranquilo.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1016-apartamento-reformado-2-quartos-na-praca.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1018-casa-terrea-com-3-quartos-e-edicula.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1020-apartamento-2-quartos-com-elevador-e-lazer.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1011-casa-de-esquina-com-2-quartos.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1005-studio-mobiliado-para-investimento.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1004-lote-em-condominio-fechado-pronto-para-construir.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1017-lote-300-m2-em-loteamento-novo.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/imoveis/mo-1021-lote-250-m2-em-rua-asfaltada-pronto-para-construir.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/loteamentos/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/loteamentos/residencial-maria-oliveira.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/bairros/estados-unidos.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/bairros/jardim-europa.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/bairros/residencial-2000.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/sobre.html</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+<url><loc>https://morahimobiliariauberaba.com.br/contato.html</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
 </urlset>
